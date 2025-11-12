@@ -1,0 +1,78 @@
+:root {
+  --bg: #0b0c0f;
+  --rim: #1f2937;
+  --rim-accent: #111827;
+  --cone: #0f1724;
+  --cone-highlight: #111827;
+  --cap: #05060a;
+  --glow: #00d4ff;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  font-family: Inter, Segoe UI, Roboto, sans-serif;
+  color: #d1d5db;
+}
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 12px;
+  height: 100vh;
+  align-items: center;
+  justify-items: center;
+  padding: 18px;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+button,
+input[type="file"] {
+  background: #111827;
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button[disabled] {
+  opacity: 0.5;
+  cursor: default;
+}
+canvas {
+  width: 100%;
+  max-width: 1000px;
+  height: 70vh;
+  background: transparent;
+  border-radius: 14px;
+  display: block;
+}
+.small {
+  font-size: 13px;
+  color: #94a3b8;
+}
+.centered {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+label {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+footer {
+  font-size: 12px;
+  color: #6b7280;
+}
