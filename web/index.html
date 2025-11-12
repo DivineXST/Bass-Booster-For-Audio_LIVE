@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Subwoofer Music Visualizer</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div>
+          <strong>Subwoofer Visualizer</strong>
+          <div class="small">WebAudio | Bass-pulse subwoofer cone</div>
+        </div>
+
+        <div class="controls">
+          <label class="centered">
+            <input
+              id="file"
+              type="file"
+              accept="audio/*"
+              style="display: none"
+            />
+            <button id="choose">Load audio file</button>
+          </label>
+
+          <button id="mic">Use mic</button>
+          <button id="play" disabled>Play</button>
+          <button id="stop" disabled>Stop</button>
+        </div>
+      </header>
+
+      <main>
+        <canvas id="c"></canvas>
+      </main>
+
+      <footer class="small">
+        Open the file or enable mic. Best effect with bass-heavy tracks.
+      </footer>
+    </div>
+  </body>
+</html>
